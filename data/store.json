@@ -1,0 +1,351 @@
+{
+  "settings": {
+    "shopName": "Style Street Clothing",
+    "address": "Main Market, Your City",
+    "phone": "9999999999",
+    "upiId": "yourshop@upi",
+    "gstPercent": 5,
+    "currency": "INR",
+    "lowStockLevel": 5
+  },
+  "products": [
+    {
+      "id": "P001",
+      "barcode": "TS003",
+      "name": "Classic Sports Cotton T-Shirt",
+      "category": "T-Shirts",
+      "price": 699,
+      "stock": 40
+    },
+    {
+      "id": "P002",
+      "barcode": "JN001",
+      "name": "Slim Fit Denim Jeans",
+      "category": "Jeans",
+      "price": 1499,
+      "stock": 16
+    },
+    {
+      "id": "P003",
+      "barcode": "PT001",
+      "name": "Formal Pants",
+      "category": "Pants",
+      "price": 1199,
+      "stock": 12
+    },
+    {
+      "id": "P004",
+      "barcode": "JG001",
+      "name": "Active Joggers",
+      "category": "Joggers",
+      "price": 899,
+      "stock": 10
+    },
+    {
+      "id": "P005",
+      "barcode": "SH001",
+      "name": "Oxford Shirt",
+      "category": "Shirts",
+      "price": 1099,
+      "stock": 8
+    },
+    {
+      "id": "P006",
+      "barcode": "SW001",
+      "name": "Dry-Fit Sports Tee",
+      "category": "Sports Wear",
+      "price": 699,
+      "stock": 20
+    },
+    {
+      "id": "P007",
+      "barcode": "SO001",
+      "name": "Running Shoes",
+      "category": "Shoes",
+      "price": 2299,
+      "stock": 11
+    }
+  ],
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Demo Loyal Customer",
+      "phone": "9876543210",
+      "joinedAt": "2025-01-01T00:00:00.000Z",
+      "lifetimeSpend": 52550.02,
+      "visitCount": 10,
+      "lastVisitAt": "2026-05-25T09:45:22.157Z"
+    },
+    {
+      "id": "C1779702386412",
+      "name": "Abhay",
+      "phone": "7485756821",
+      "joinedAt": "2026-05-25T09:46:26.412Z",
+      "lifetimeSpend": 5978.7,
+      "visitCount": 2,
+      "lastVisitAt": "2026-05-25T09:49:23.889Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "S1779701716692",
+      "invoiceNumber": "INV-20260525-0001",
+      "date": "2026-05-25T09:35:16.692Z",
+      "customer": {
+        "id": "C001",
+        "name": "Demo Loyal Customer",
+        "phone": "9876543210"
+      },
+      "lines": [
+        {
+          "productId": "P001",
+          "barcode": "TS001",
+          "name": "Classic Cotton T-Shirt",
+          "category": "T-Shirts",
+          "quantity": 1,
+          "price": 599,
+          "total": 599
+        },
+        {
+          "productId": "P004",
+          "barcode": "JG001",
+          "name": "Active Joggers",
+          "category": "Joggers",
+          "quantity": 1,
+          "price": 899,
+          "total": 899
+        },
+        {
+          "productId": "P005",
+          "barcode": "SH001",
+          "name": "Oxford Shirt",
+          "category": "Shirts",
+          "quantity": 1,
+          "price": 1099,
+          "total": 1099
+        },
+        {
+          "productId": "P003",
+          "barcode": "PT001",
+          "name": "Formal Pants",
+          "category": "Pants",
+          "quantity": 2,
+          "price": 1199,
+          "total": 2398
+        },
+        {
+          "productId": "P002",
+          "barcode": "JN001",
+          "name": "Slim Fit Denim Jeans",
+          "category": "Jeans",
+          "quantity": 1,
+          "price": 1499,
+          "total": 1499
+        },
+        {
+          "productId": "P007",
+          "barcode": "SO001",
+          "name": "Running Shoes",
+          "category": "Shoes",
+          "quantity": 1,
+          "price": 2299,
+          "total": 2299
+        }
+      ],
+      "subtotal": 8793,
+      "tier": {
+        "name": "Gold",
+        "percent": 5
+      },
+      "shoppingPercent": 2,
+      "discountPercent": 7,
+      "discountAmount": 615.51,
+      "taxableAmount": 8177.49,
+      "gstPercent": 5,
+      "gstAmount": 408.87,
+      "grandTotal": 8586.36,
+      "payment": {
+        "method": "upi",
+        "status": "paid",
+        "reference": ""
+      }
+    },
+    {
+      "id": "S1779702322145",
+      "invoiceNumber": "INV-20260525-0002",
+      "date": "2026-05-25T09:45:22.157Z",
+      "customer": {
+        "id": "C001",
+        "name": "Demo Loyal Customer",
+        "phone": "9876543210"
+      },
+      "lines": [
+        {
+          "productId": "P001",
+          "barcode": "TS001",
+          "name": "Classic Cotton T-Shirt",
+          "category": "T-Shirts",
+          "quantity": 9,
+          "price": 599,
+          "total": 5391
+        },
+        {
+          "productId": "P004",
+          "barcode": "JG001",
+          "name": "Active Joggers",
+          "category": "Joggers",
+          "quantity": 10,
+          "price": 899,
+          "total": 8990
+        },
+        {
+          "productId": "P005",
+          "barcode": "SH001",
+          "name": "Oxford Shirt",
+          "category": "Shirts",
+          "quantity": 11,
+          "price": 1099,
+          "total": 12089
+        },
+        {
+          "productId": "P006",
+          "barcode": "SW001",
+          "name": "Dry-Fit Sports Tee",
+          "category": "Sports Wear",
+          "quantity": 4,
+          "price": 699,
+          "total": 2796
+        }
+      ],
+      "subtotal": 29266,
+      "tier": {
+        "name": "Gold",
+        "percent": 5
+      },
+      "shoppingPercent": 4,
+      "discountPercent": 9,
+      "discountAmount": 2633.94,
+      "taxableAmount": 26632.06,
+      "gstPercent": 5,
+      "gstAmount": 1331.6,
+      "grandTotal": 27963.66,
+      "payment": {
+        "method": "cash",
+        "status": "paid",
+        "reference": ""
+      }
+    },
+    {
+      "id": "S1779702454620",
+      "invoiceNumber": "INV-20260525-0003",
+      "date": "2026-05-25T09:47:34.620Z",
+      "customer": {
+        "id": "C1779702386412",
+        "name": "Abhay",
+        "phone": "7485756821"
+      },
+      "lines": [
+        {
+          "productId": "P001",
+          "barcode": "TS003",
+          "name": "Classic Sports Cotton T-Shirt",
+          "category": "T-Shirts",
+          "quantity": 1,
+          "price": 699,
+          "total": 699
+        }
+      ],
+      "subtotal": 699,
+      "tier": {
+        "name": "New",
+        "percent": 0
+      },
+      "shoppingPercent": 0,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "taxableAmount": 699,
+      "gstPercent": 5,
+      "gstAmount": 34.95,
+      "grandTotal": 733.95,
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "Abhay"
+      }
+    },
+    {
+      "id": "S1779702563889",
+      "invoiceNumber": "INV-20260525-0004",
+      "date": "2026-05-25T09:49:23.889Z",
+      "customer": {
+        "id": "C1779702386412",
+        "name": "Abhay",
+        "phone": "7485756821"
+      },
+      "lines": [
+        {
+          "productId": "P002",
+          "barcode": "JN001",
+          "name": "Slim Fit Denim Jeans",
+          "category": "Jeans",
+          "quantity": 1,
+          "price": 1499,
+          "total": 1499
+        },
+        {
+          "productId": "P004",
+          "barcode": "JG001",
+          "name": "Active Joggers",
+          "category": "Joggers",
+          "quantity": 1,
+          "price": 899,
+          "total": 899
+        },
+        {
+          "productId": "P003",
+          "barcode": "PT001",
+          "name": "Formal Pants",
+          "category": "Pants",
+          "quantity": 1,
+          "price": 1199,
+          "total": 1199
+        },
+        {
+          "productId": "P001",
+          "barcode": "TS003",
+          "name": "Classic Sports Cotton T-Shirt",
+          "category": "T-Shirts",
+          "quantity": 1,
+          "price": 699,
+          "total": 699
+        },
+        {
+          "productId": "P006",
+          "barcode": "SW001",
+          "name": "Dry-Fit Sports Tee",
+          "category": "Sports Wear",
+          "quantity": 1,
+          "price": 699,
+          "total": 699
+        }
+      ],
+      "subtotal": 4995,
+      "tier": {
+        "name": "New",
+        "percent": 0
+      },
+      "shoppingPercent": 0,
+      "discountPercent": 0,
+      "discountAmount": 0,
+      "taxableAmount": 4995,
+      "gstPercent": 5,
+      "gstAmount": 249.75,
+      "grandTotal": 5244.75,
+      "payment": {
+        "method": "card",
+        "status": "paid",
+        "reference": "Abhay"
+      }
+    }
+  ]
+}
